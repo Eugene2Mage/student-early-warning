@@ -8,9 +8,9 @@ Predicting which university students are at risk of dropping out, using only inf
 Which students may need extra help, early enough for staff to act?
 
 ## Data
-Source:*[Predict Students' Dropout and Academic Success](https://archive.ics.uci.edu/dataset/697) (UCI Machine Learning Repository, CC BY 4.0), also available on Kaggle.
-Size:4,424 students from a Portuguese higher education institution, 35 columns
-Used:the 3,630 students whose outcome is known (Graduate or Dropout). The 794 still enrolled were removed because their outcome is unknown.
+Source: [Predict Students' Dropout and Academic Success](https://archive.ics.uci.edu/dataset/697) (UCI Machine Learning Repository, CC BY 4.0), also available on Kaggle.
+Size:  4,424 students from a Portuguese higher education institution, 35 columns
+Used:  the 3,630 students whose outcome is known (Graduate or Dropout). The 794 still enrolled were removed because their outcome is unknown.
 Target: dropout (39.1% of students) vs graduate (60.9%)
 
 ## A decision about timing
