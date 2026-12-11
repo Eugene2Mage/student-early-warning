@@ -59,11 +59,10 @@ The strongest early signal is how many units a student passes in their first sem
 Because the strongest signal only appears at the end of the semester, a student passing 3 or fewer units has often already disengaged. The most practical use of the model is to flag students for support right away, and a mid-semester warning would need earlier data than this dataset holds.
 
 ## Limitations
-Portuguese university data. These patterns are not evidence about learners in other countries or institutions, and the model shouldn't be used on them without retraining.
+These patterns are not evidence about learners in other countries or institutions, and the model shouldn't be used on them without retraining.
 Associations, not causes. The data doesn't say why students leave.
 Late dropouts are hidden in the first semester. Some students leave during the semester, so low unit counts may partly reflect students who had already left.
 Fee and debtor timing is unknown.I excluded them from the headline model. They improve recall by about 4 points in cross-validation, but are only safe to use if the recording date can be confirmed.
-Overlapping features. Units enrolled, credited, evaluated and approved overlap heavily, so I read them as a group and didn't interpret their coefficients one by one. Economy-wide indicators (GDP, inflation, unemployment) are omitted from the chart because they take the same value for students who enrolled together.
 Enrolled students were excluded, so the model says nothing about students whose outcome isn't known yet.
 
 
